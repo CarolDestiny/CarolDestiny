@@ -1,85 +1,35 @@
-<!--
-  Carol Destiny | GitHub Profile README
-  All local images use relative paths so this file can be moved into
-  the public profile repository without changing the asset references.
-  avator1 is the signed variant of avator2, so only one portrait is shown.
--->
+<p><img src="assets/morning.png" alt="Carol Destiny — a morning train along the coast" width="100%"></p>
 
-<p align="center">
-  <img src="./banner.jpg" alt="Carol Destiny profile banner" width="100%" />
+<p><img src="assets/greeting.png" alt="Dear visitor," width="186"></p>
+
+<p>I’m Carol. I write systems software in C++ and optimize multithreaded code.<br>
+I’m interested in distributed systems and high-performance computing.</p>
+
+<p>
+<img src="assets/cpp.png" alt="C++" width="70">
+<img src="assets/go.png" alt="Go" width="67">
+<img src="assets/python.png" alt="Python" width="92">
+<img src="assets/qt.png" alt="Qt" width="60">
+<img src="assets/cmake.png" alt="CMake" width="90">
+<img src="assets/linux.png" alt="Linux" width="79">
+<img src="assets/git.png" alt="Git" width="63">
 </p>
 
-<table>
-  <tr>
-    <td width="68%" valign="top">
-      <h1>Hi, I'm Carol Destiny</h1>
-      <p>
-        <img src="https://img.shields.io/badge/C%2B%2B%20%2F%20Qt%20%2F%20Go%20%2F%20Python-111827?style=flat-square" alt="C++ Qt Go Python" />
-        <img src="https://img.shields.io/badge/INFJ-b91c1c?style=flat-square" alt="INFJ" />
-      </p>
-      <p>
-        <a href="https://github.com/CarolDestiny" style="text-decoration: none; display: inline-block;">
-          <img src="https://img.shields.io/badge/GitHub-CarolDestiny-111827?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" />
-        </a>
-        <a href="mailto:CarolDestinyLi@outlook.com" style="text-decoration: none; display: inline-block;">
-          <img src="https://img.shields.io/badge/Email-Contact-dc2626?style=flat-square&logo=microsoftoutlook&logoColor=white" alt="Email Carol Destiny" />
-        </a>
-        <img src="https://komarev.com/ghpvc/?username=CarolDestiny&style=flat-square&color=dc2626&label=PROFILE+VIEWS" alt="Profile views" />
-      </p>
-    </td>
-    <td width="32%" align="center" valign="middle">
-      <img src="./avator2.JPG" alt="Carol Destiny avatar" width="80%" />
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://github.com/CarolDestiny?tab=repositories">Explore my repositories</a>
+<p>
+<img src="assets/leaf.png" alt="INFJ" width="62">
+<img src="assets/osmanthus.png" alt="Osmanthus cake" width="141">
+<a href="mailto:CarolDestinyLi@outlook.com"><img src="assets/mail.png" alt="Email me" width="82"></a>
 </p>
 
----
+<p><img src="assets/activity.png" alt="GitHub activity, 14 June through 12 December 2026. 219 contributions on 44 active days. 9 consecutive days through 12 December." width="100%"></p>
 
-## What I work with
+<p><img src="assets/projects.png" alt="Pinned projects" width="181"></p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,cmake,qt,go,python,html,git,github&perline=8" alt="C++, CMake, Qt, Go, Python, HTML, Git and GitHub" />
+<p>
+<a href="https://github.com/CarolDestiny/CarolDestiny"><img src="assets/repo-caroldestiny.png" alt="CarolDestiny/CarolDestiny — Profile README and artwork" width="354"></a>
+<a href="https://github.com/CarolDestiny/destiny"><img src="assets/repo-destiny.png" alt="CarolDestiny/destiny — Personal repository" width="354"></a>
+<a href="https://github.com/NeverENG/SeekMemory"><img src="assets/repo-seekmemory.png" alt="NeverENG/SeekMemory — Evidence-backed memory for AI agents" width="354"></a>
+<a href="https://github.com/apache/dubbo-net"><img src="assets/repo-dubbo-net.png" alt="apache/dubbo-net — Apache Dubbo for .NET" width="354"></a>
 </p>
 
-| Focus | Tools |
-| :--- | :--- |
-| Systems & networking | C++, libcurl, Win32 |
-| Desktop applications | Qt |
-| Services & scripting | Go, Python |
-| Collaboration & web | Git, GitHub, HTML |
-
-## GitHub, at a glance
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=CarolDestiny&hide_border=true&border_radius=10&background=0d1117&ring=ff6b78&fire=f97316&currStreakLabel=ff6b78&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" />
-    <img width="70%" src="https://streak-stats.demolab.com?user=CarolDestiny&hide_border=true&border_radius=10&background=fffafa&ring=dc2626&fire=f97316&currStreakLabel=b91c1c&sideLabels=374151&currStreakNum=111827&sideNums=111827&dates=6b7280" alt="CarolDestiny's GitHub contribution streak" />
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://github.com/CarolDestiny?tab=overview">View live contribution activity on GitHub</a>
-</p>
-
-## A little more about me
-
-<ul>
-  <li><strong>Personality:</strong> INFJ</li>
-  <li><strong>Favorite treat:</strong> Osmanthus cake</li>
-  <li><strong>Contact:</strong> <a href="mailto:CarolDestinyLi@outlook.com">CarolDestinyLi@outlook.com</a></li>
-</ul>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./signature-dark.png" />
-    <img src="./signature-light.png" alt="May every beautiful journey find its graceful full stop." width="88%" />
-  </picture>
-</p>
-
-<p align="center">
-  <sub>Thanks for stopping by. Have a thoughtful day.</sub>
-</p>
+<p><img src="assets/piano.png" alt="May every beautiful journey find its graceful full stop." width="100%"></p>
