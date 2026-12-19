@@ -21,7 +21,7 @@ I’m interested in distributed systems and high-performance computing.</p>
 <a href="mailto:CarolDestinyLi@outlook.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night/mail.png"><img src="assets/mail.png" alt="Email me" width="82"></picture></a>
 </p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night/activity.png"><img src="assets/activity.png" alt="GitHub activity, 19 June 2026 through 17 December 2026. 225 contributions on 48 active days. 0-day streak." width="100%"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night/activity.png"><img src="assets/activity.png" alt="GitHub activity, 20 June 2026 through 18 December 2026. 225 contributions on 48 active days. 0-day streak." width="100%"></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/night/projects.png"><img src="assets/projects.png" alt="Pinned projects" width="181"></picture></p>
 
